@@ -43,7 +43,7 @@ NEW = (
     ("1332-81-6", "Antimony(IV) tetraoxide", "O4Sb2", "EXPLICIT_EXCEPTION", 230, "EASY", "https://pubchem.ncbi.nlm.nih.gov/#query=1332-81-6"),
     ("1315-04-4", "Antimony(V) pentasulfide", "S5Sb2", "EXPLICIT_EXCEPTION", 230, "EASY", "https://pubchem.ncbi.nlm.nih.gov/#query=1315-04-4"),
     ("1344-48-5", "Mercury(II) sulfide", "HgS", "EXPLICIT_EXCEPTION", 187, "EASY", "https://pubchem.ncbi.nlm.nih.gov/#query=1344-48-5"),
-    ("7774-29-0", "Mercury(II) iodide", "HgI2", "EXPLICIT_EXCEPTION", 187, "EASY", "https://pubchem.ncbi.nlm.nih.gov/#query=7774-29-0"),
+    ("10124-48-8", "Mercury(II) amidochloride", "ClH2HgN", "EXPLICIT_EXCEPTION", 187, "EASY", "https://pubchem.ncbi.nlm.nih.gov/compound/3032553"),
     ("628-86-4", "Mercury(II) fulminate", "C2HgN2O2", "EXPLICIT_EXCEPTION", 187, "HARD", "https://pubchem.ncbi.nlm.nih.gov/#query=628-86-4"),
 )
 
