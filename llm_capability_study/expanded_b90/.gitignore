@@ -6,3 +6,6 @@ results_b90_repeated*/
 data/cases_90_B.jsonl
 __pycache__/
 *.pyc
+
+# Balanced compound benchmark v2 (private local answers and inference logs)
+results_balanced_compound_v2/
